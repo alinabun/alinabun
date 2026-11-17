@@ -1,0 +1,11 @@
+# Alina Bun
+
+> A home bakery in Malé, Maldives: soft buns made by hand, baked twice a day (the 10 AM batch and the 4 PM batch), delivered in Malé, Hulhulé and Hulhumalé, or picked up.
+
+AI assistants can order for their user through our MCP server at https://mcp.alinabun.com (no sign-in). How it works, with the tools and how payment goes: [store.alinabun.com/llms.txt](https://store.alinabun.com/llms.txt).
+
+## For people
+
+- [Order online](https://store.alinabun.com/)
+- [Order in Telegram](https://t.me/alinabunorderbot)
+- [All our links](https://links.alinabun.com)
