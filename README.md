@@ -42,7 +42,10 @@ store.alinabun.com), so nothing here goes stale:
 Change those in the store admin, never in this repo.
 One exception, for search engines and AI answers (they read the page without running it): the bun cards,
 the menu in the structured data (`hasMenu` in `index.html`) and the menu in `llms.txt` are written out by hand,
-with names, prices and descriptions. When a bun is added, renamed, repriced or taken off for good, update all three. If the API can't be reached,
+with names, prices and descriptions, and each bun has its own page, `buns/<slug>/` (ingredients, photos, how to order;
+written by `tools/build-bun-pages.py` from its `BUNS` list, which also writes `sitemap.xml`:
+`uv run -q --with pillow python tools/build-bun-pages.py`). When a bun is added, renamed, repriced or taken off for good,
+update all four (and the cards on links.alinabun.com). If the API can't be reached,
 the page still works: the live lines stay hidden, Instagram links keep the handle in the HTML, and the text
 falls back to neutral wording ("by the evening before", "a small fee").
 

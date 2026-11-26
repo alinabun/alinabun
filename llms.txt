@@ -8,14 +8,14 @@ AI assistants can order for their user through our MCP server at https://mcp.ali
 
 Prices per bun, in MVR. What's on sale on a given day, and how many are left, is live on the [order page](https://store.alinabun.com/) (or the MCP tool `get_menu`).
 
-- Beef: MVR 68. Seasoned beef inside, under a golden cap of baked cheese.
-- Tuna: MVR 30. Savoury, seasoned and properly filled, under a glossy glaze flecked with chilli.
-- Cream: MVR 30. Soft and sweet, with a golden swirl baked into the top.
-- Sesame: MVR 15. A soft knot of dough, glazed and scattered with sesame.
-- Chocolate: MVR 30. Criss-crossed with chocolate on top, and chocolate all the way through.
-- Cheese Sausage: MVR 40. A braided bun with sausage and sweetcorn, a creamy drizzle and a pinch of chilli.
-- Lava Creme Cheese: MVR 60. Break it open and the cream cheese filling flows out.
-- Cheesy Beef Pockets: MVR 105. Golden pockets packed with spiced minced beef, peppers and cheese.
+- [Beef](https://alinabun.com/buns/beef/): MVR 68. Seasoned beef inside, under a golden cap of baked cheese.
+- [Tuna](https://alinabun.com/buns/tuna/): MVR 30. Savoury, seasoned and properly filled, under a glossy glaze flecked with chilli.
+- [Cream](https://alinabun.com/buns/cream/): MVR 30. Soft and sweet, with a golden swirl baked into the top.
+- [Sesame](https://alinabun.com/buns/sesame/): MVR 15. A soft knot of dough, glazed and scattered with sesame.
+- [Chocolate](https://alinabun.com/buns/chocolate/): MVR 30. Criss-crossed with chocolate on top, and chocolate all the way through.
+- [Cheese Sausage](https://alinabun.com/buns/cheese-sausage/): MVR 40. A braided bun with sausage and sweetcorn, a creamy drizzle and a pinch of chilli.
+- [Lava Creme Cheese](https://alinabun.com/buns/lava-creme-cheese/): MVR 60. Break it open and the cream cheese filling flows out.
+- [Cheesy Beef Pockets](https://alinabun.com/buns/cheesy-beef-pockets/): MVR 105. Golden pockets packed with spiced minced beef, peppers and cheese.
 
 Baked twice a day: the 10 AM batch and the 4 PM batch. Pre-orders for a day close at 6 PM the day before; after that, the day's extras can be ordered until they sell out. Delivery in Malé (small fee), Hulhulé and Hulhumalé, to a boat, or pickup.
 
