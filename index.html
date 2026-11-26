@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Alina Bun · Softest bun you will ever touch</title>
-<meta name="description" content="Soft, golden buns made by hand in Malé, the morning you get them. Pre-order the day before, and we bring them to your door or your boat. Or pick them up.">
+<meta name="description" content="Soft, golden buns made by hand in Malé, baked twice a day: ready at 10 AM and 4 PM. Pre-order the day before, and we bring them to your door or your boat. Or pick them up.">
 <meta name="theme-color" content="#3B2417">
 <link rel="canonical" href="https://alinabun.com/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Alina Bun">
 <meta property="og:title" content="Alina Bun · Softest bun you will ever touch">
-<meta property="og:description" content="Soft, golden buns made by hand in Malé, the morning you get them.">
+<meta property="og:description" content="Soft, golden buns made by hand in Malé, baked twice a day.">
 <meta property="og:url" content="https://alinabun.com/">
 <meta property="og:image" content="https://alinabun.com/assets/og.jpg">
 <meta property="og:image:width" content="1200">
@@ -31,10 +31,18 @@
 {"@context": "https://schema.org", "@type": "Bakery", "name": "Alina Bun", "url": "https://alinabun.com/",
  "image": "https://alinabun.com/assets/og.jpg", "logo": "https://alinabun.com/assets/apple-touch-icon.png",
  "slogan": "Softest bun you will ever touch",
- "description": "Soft, golden buns made by hand in Malé, the morning you get them. Pre-order the day before for delivery or pickup.",
+ "description": "Soft, golden buns made by hand in Malé, baked twice a day (ready at 10 AM and 4 PM). Pre-order the day before, or order the extras on the day, for delivery or pickup.",
  "servesCuisine": "Bakery", "priceRange": "MVR", "currenciesAccepted": "MVR, USD",
  "address": {"@type": "PostalAddress", "addressLocality": "Malé", "addressCountry": "MV"},
- "areaServed": "Malé, Maldives", "hasMenu": "https://store.alinabun.com/",
+ "areaServed": "Malé, Maldives", "hasMenu": {"@type": "Menu", "name": "Buns", "url": "https://store.alinabun.com/", "hasMenuSection": {"@type": "MenuSection", "name": "Buns", "description": "Baked twice a day: the 10 AM batch and the 4 PM batch. Prices per bun.", "hasMenuItem": [
+  {"@type": "MenuItem", "name": "Beef", "description": "Seasoned beef inside, under a golden cap of baked cheese.", "offers": {"@type": "Offer", "price": "68", "priceCurrency": "MVR"}},
+  {"@type": "MenuItem", "name": "Tuna", "description": "Savoury, seasoned and properly filled, under a glossy glaze flecked with chilli.", "offers": {"@type": "Offer", "price": "30", "priceCurrency": "MVR"}},
+  {"@type": "MenuItem", "name": "Cream", "description": "Soft and sweet, with a golden swirl baked into the top.", "offers": {"@type": "Offer", "price": "30", "priceCurrency": "MVR"}},
+  {"@type": "MenuItem", "name": "Sesame", "description": "A soft knot of dough, glazed and scattered with sesame.", "offers": {"@type": "Offer", "price": "15", "priceCurrency": "MVR"}},
+  {"@type": "MenuItem", "name": "Chocolate", "description": "Criss-crossed with chocolate on top, and chocolate all the way through.", "offers": {"@type": "Offer", "price": "30", "priceCurrency": "MVR"}},
+  {"@type": "MenuItem", "name": "Cheese Sausage", "description": "A braided bun with sausage and sweetcorn, a creamy drizzle and a pinch of chilli.", "offers": {"@type": "Offer", "price": "40", "priceCurrency": "MVR"}},
+  {"@type": "MenuItem", "name": "Lava Creme Cheese", "description": "Break it open and the cream cheese filling flows out.", "offers": {"@type": "Offer", "price": "60", "priceCurrency": "MVR"}},
+  {"@type": "MenuItem", "name": "Cheesy Beef Pockets", "description": "Golden pockets packed with spiced minced beef, peppers and cheese.", "offers": {"@type": "Offer", "price": "105", "priceCurrency": "MVR"}}]}},
  "sameAs": ["https://www.instagram.com/alina.bun_/", "https://www.tiktok.com/@alina.bun_", "https://www.facebook.com/share/1CqeotLEx9/", "https://links.alinabun.com/"]}
 </script>
 </head>
@@ -68,7 +76,7 @@
         <span class="line"><span style="--i:1">you will</span></span>
         <span class="line"><span style="--i:2"><em>ever touch.</em></span></span>
       </h1>
-      <p class="lede hero-fade">Golden buns made by hand, the morning you get them. Boxed one by one and brought to your door, or your boat.</p>
+      <p class="lede hero-fade">Golden buns made by hand, baked twice a day: ready at 10 AM and 4 PM. Boxed one by one and brought to your door, or your boat.</p>
       <p class="live light hero-fade" data-live hidden><span class="dot" aria-hidden="true"></span><span data-live-text></span></p>
       <div class="btn-row hero-fade">
         <a class="btn btn-light" href="https://store.alinabun.com/" data-track="order-hero">Order buns <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
@@ -240,7 +248,7 @@
         </li>
         <li class="step reveal">
           <div class="step-media"><button class="zoom " type="button" data-zoom="assets/img/oven-1600.avif" data-zoom-jpg="assets/img/oven-960.jpg"><picture><source type="image/avif" srcset="assets/img/oven-480.avif 480w, assets/img/oven-960.avif 960w, assets/img/oven-1600.avif 1600w" sizes="(min-width: 900px) 520px, 90vw"><img src="assets/img/oven-960.jpg" width="960" height="1280" alt="Buns baking in the oven" loading="lazy" decoding="async"></picture></button></div>
-          <div><p class="step-num">03</p><h3>Baked golden</h3><p>Out of the oven the morning you get them. That's the whole secret.</p></div>
+          <div><p class="step-num">03</p><h3>Baked golden</h3><p>Out of the oven the day you get them, at 10 AM or 4 PM. That's the whole secret.</p></div>
         </li>
         <li class="step reveal">
           <div class="step-media">
@@ -338,7 +346,7 @@
 
   <section class="cta sheet" aria-labelledby="cta-title">
     <h2 id="cta-title" class="reveal">Hungry?</h2>
-    <p data-live-cta>Fresh buns, made the morning you get them.</p>
+    <p data-live-cta>Fresh buns, made the day you get them.</p>
     <div class="btn-row">
       <a class="btn btn-dark" href="https://store.alinabun.com/" data-track="order-cta">Order buns <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
       <a class="btn btn-ghost" data-instagram data-track="message" href="https://www.instagram.com/alina.bun_/">Message us on Instagram</a>

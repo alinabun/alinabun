@@ -39,7 +39,10 @@ store.alinabun.com), so nothing here goes stale:
 - `/delivery-dates`: the next order day, the cutoff hour, extras left today,
   the delivery fees in and outside Malé and the Instagram handle.
 
-Change those in the store admin, never in this repo. If the API can't be reached,
+Change those in the store admin, never in this repo.
+One exception, for search engines and AI answers (they read the page without running it): the bun cards,
+the menu in the structured data (`hasMenu` in `index.html`) and the menu in `llms.txt` are written out by hand,
+with names, prices and descriptions. When a bun is added, renamed, repriced or taken off for good, update all three. If the API can't be reached,
 the page still works: the live lines stay hidden, Instagram links keep the handle in the HTML, and the text
 falls back to neutral wording ("by the evening before", "a small fee").
 
