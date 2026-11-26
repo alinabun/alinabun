@@ -69,6 +69,11 @@ PHOTOS = {
     "flowers-cream-3": ("IMG_2970.JPG", None),
     "flowers-label": ("IMG_2971.JPG", None),
     "ixora-tuna": ("IMG_2972.JPG", None),
+    # The newer buns; store-* are the store's own product photos (Supabase Storage, bucket products).
+    "beef-plate": ("beef_bun.PNG", None),
+    "sausage-tray": ("store-sausage.jpg", None),
+    "lava-plate": ("store-lava.jpg", (0.22, 0.30, 0.78, 0.82)),  # the plate is mostly empty: close in on the bun
+    "beef-pockets": ("store-pockets.jpg", None),
 }
 
 # Close-ups on white paper -> transparent cut-outs.
@@ -117,7 +122,8 @@ def photos():
                 im = im.crop((round(crop[0] * w), round(crop[1] * h), round(crop[2] * w), round(crop[3] * h)))
             sizes = []
             for w in WIDTHS:
-                if w > im.width and sizes:
+                # Smaller than the next width: skip it, except a small original (under 960) still gets its "960" at full size.
+                if w > im.width and sizes and not (w == 960 and sizes[-1][1] < im.width):
                     continue
                 cw = min(w, im.width)
                 r = im.resize((cw, round(im.height * cw / im.width)), Image.LANCZOS)

@@ -234,6 +234,8 @@
       if (p.description) $(".bun-desc", card).textContent = p.description;
       const meta = $(".bun-meta", card);
       meta.replaceChildren(chip(mvr(p.price_mvr)));
+      card.classList.toggle("is-new", !!p.is_new); // the store admin's "New" badge
+      if (p.is_new) meta.prepend(chip("New", "is-new"));
       if (extrasToday) {
         const n = extrasToday.products[p.id] ?? 0;
         meta.append(chip(n ? `${n} left today` : "Sold out today", n ? "is-hot" : ""));

@@ -295,6 +295,10 @@ h2 em { font-weight: 500; color: var(--golden-crust); }
 }
 .bun[data-tone="dark"] .chip { background: rgba(var(--mb), .12); }
 .chip.is-hot { background: var(--golden-crust); color: var(--white); }
+/* A bun the store marks New: a dark-roast pill and a golden-crust ring round its card. */
+.chip.is-new { background: var(--dark-roast); color: var(--milk-bun); text-transform: uppercase; letter-spacing: .06em; }
+.bun[data-tone="dark"] .chip.is-new { background: var(--milk-bun); color: var(--dark-roast); }
+.bun.is-new { box-shadow: 0 0 0 3px var(--golden-crust), 0 30px 60px -36px rgba(var(--dr), .45); }
 .bun-photos { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: auto; padding-top: 18px; }
 
 /* ── Zoomable photos (any photo opens full screen) ─────────────────── */
