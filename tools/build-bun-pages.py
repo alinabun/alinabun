@@ -143,7 +143,7 @@ def page(b):
       <div class="bp-copy">
         <p class="eyebrow">Home bakery · Malé, Maldives</p>
         <h1>{e(t)}</h1>
-        <p class="bun-meta">{'<span class="chip is-new">New</span>' if b.get('new') else ''}<span class="chip">MVR {b['price']}</span><span class="chip">Baked at 10 AM and 4 PM</span></p>
+        <p class="bun-meta">{'<span class="chip is-new">New</span>' if b.get('new') else ''}<span class="chip">MVR {b['price']}</span><span class="chip">Baked at 8 AM and 4 PM</span></p>
         <p class="lede">{e(b['short'])}</p>
         {''.join(f'<p class="bp-text">{e(p)}</p>' for p in b['story'])}
         <div class="btn-row"><a class="btn btn-dark" href="{STORE}">Order {e(t.lower() if 'Pockets' not in t else t)} <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
@@ -165,7 +165,7 @@ def page(b):
       <div class="bp-box">
         <h2>When and how to get it</h2>
         <ul>
-          <li>Baked twice a day: the 10 AM batch and the 4 PM batch.</li>
+          <li>Baked twice a day: the 8 AM batch and the 4 PM batch.</li>
           <li>Pre-order by 6 PM the day before. After that, order the day's extras until they sell out.</li>
           <li>Delivered in Malé, Hulhulé and Hulhumalé, even to your boat. Or pick it up.</li>
           <li>Order on <a href="{STORE}">store.alinabun.com</a> or in <a href="https://t.me/alinabunorderbot">Telegram</a>.</li>

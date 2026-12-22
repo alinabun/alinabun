@@ -149,6 +149,7 @@
     for (const el of $$("[data-cutoff]")) el.textContent = `by ${hourText(d.cutoff_hour)} the day before`;
     if (d.delivery_fee_male_mvr) for (const el of $$("[data-fee-male]")) el.textContent = mvr(d.delivery_fee_male_mvr);
     if (d.delivery_fee_outside_male_mvr) for (const el of $$("[data-fee]")) el.textContent = mvr(d.delivery_fee_outside_male_mvr);
+    if (d.delivery_fee_hulhule_mvr) for (const el of $$("[data-fee-hulhule]")) el.textContent = mvr(d.delivery_fee_hulhule_mvr);
     if (d.instagram) {
       for (const a of $$("[data-instagram]")) {
         a.href = `https://www.instagram.com/${encodeURIComponent(d.instagram)}/`;
