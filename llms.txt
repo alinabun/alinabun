@@ -1,6 +1,6 @@
 # Alina Bun
 
-> A home bakery in Malé, Maldives: soft buns made by hand, baked twice a day (the 8 AM batch and the 4 PM batch), delivered in Malé, Hulhulé and Hulhumalé, or picked up.
+> A home bakery in Malé, Maldives: soft buns made by hand, baked throughout the day, delivered in Malé, Hulhulé and Hulhumalé, or picked up.
 
 AI assistants can order for their user through our MCP server at https://mcp.alinabun.com (no sign-in). How it works, with the tools and how payment goes: [store.alinabun.com/llms.txt](https://store.alinabun.com/llms.txt).
 
@@ -17,7 +17,7 @@ Prices per bun, in MVR. What's on sale on a given day, and how many are left, is
 - [Lava Creme Cheese](https://alinabun.com/buns/lava-creme-cheese/): MVR 60. Break it open and the cream cheese filling flows out.
 - [Cheesy Beef Pockets](https://alinabun.com/buns/cheesy-beef-pockets/): MVR 105. Golden pockets packed with spiced minced beef, peppers and cheese.
 
-Baked twice a day: the 8 AM batch and the 4 PM batch. Pre-orders for a day close at 6 PM the day before; after that, the day's extras can be ordered until they sell out. Open 8 AM to 11 PM. Delivery is by gaadiya: MVR 18 in Malé, MVR 48 to Hulhumalé, MVR 72 to Hulhulé, to a boat, or free pickup.
+Baked throughout the day. Pre-orders for a day close at 6 PM the day before; after that, the day's extras can be ordered until they sell out. Open 8 AM to 11 PM. Delivery is by gaadiya: MVR 18 in Malé, MVR 48 to Hulhumalé, MVR 72 to Hulhulé, to a boat, or free pickup.
 
 ## For people
 
